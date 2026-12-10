@@ -1,16 +1,27 @@
-## Hi there 👋
+# Aylin | Robotics & Artificial Intelligence
 
-<!--
-**aylinokut08/aylinokut08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🤖 Robotics and Artificial Intelligence Student
 
-Here are some ideas to get you started:
+Hello! I'm Aylin, a student interested in robotics, artificial intelligence, and software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Skills
+- Python
+- MySQL
+- Tinkercad
+- OpenSCAD
+
+### 🚀 Interests
+- Artificial Intelligence
+- Robotics
+- Automation
+- 3D Design
+- Software Development
+
+### 🎯 Goals
+I aim to improve my programming skills, develop innovative robotic projects, and build practical AI applications.
+
+### 📚 Currently Learning
+- Python Development
+- Database Management
+- Robotics Projects
+- Artificial Intelligence
